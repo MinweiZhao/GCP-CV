@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "Please cite the AAAI-27 paper listed under preferred-citation."
+title: "GCP-CV"
+url: "https://github.com/MinweiZhao/GCP-CV"
+authors:
+  - family-names: Zhao
+    given-names: Minwei
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    email: m.zhao@connect.hkust-gz.edu.cn
+  - family-names: Fang
+    given-names: Sitao
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Law
+    given-names: Stephen
+    affiliation: "The Chinese University of Hong Kong"
+  - family-names: Xiang
+    given-names: Guangyu
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Zhang
+    given-names: Dailuo
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Su
+    given-names: Yunlei
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Du
+    given-names: Jiawang
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Wu
+    given-names: Cai
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    email: caiwu@hkust-gz.edu.cn
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation"
+  collection-title: "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027
+  authors:
+    - family-names: Zhao
+      given-names: Minwei
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+      email: m.zhao@connect.hkust-gz.edu.cn
+    - family-names: Fang
+      given-names: Sitao
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    - family-names: Law
+      given-names: Stephen
+      affiliation: "The Chinese University of Hong Kong"
+    - family-names: Xiang
+      given-names: Guangyu
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    - family-names: Zhang
+      given-names: Dailuo
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    - family-names: Su
+      given-names: Yunlei
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    - family-names: Du
+      given-names: Jiawang
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+    - family-names: Wu
+      given-names: Cai
+      affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+      email: caiwu@hkust-gz.edu.cn
