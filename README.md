@@ -4,15 +4,6 @@
 
 Companion to *Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation*, accepted to the **AAAI 2027 Main Technical Track**.
 
-<details>
-<summary>中文简介</summary>
-
-假设你想用一座城市的街区数据预测房价。你选出一部分街区，把房价留作测试。即使两种划分留出的街区数量差不多、在地图上也一样分散，它们周围的街区仍然可能很不一样。图神经网络会用到邻居的信息，所以换一种同样合理的划分，模型的排名就可能改变。
-
-GCP-CV 的做法是先找出两套在地理分布等条件上接近、但训练区与测试区的邻居特征差异一小一大的划分，再用两套划分评估同一批模型。仓库里的评分工具可以直接检查你已有的划分。给它每个街区的特征、街区之间的连接和每个街区所属的折，它会告诉你训练区和测试区在邻居信息上相差多少。评分时不用提供房价，也不用先训练模型。
-
-</details>
-
 ## Why can two similar-looking splits give different results?
 
 Imagine predicting house prices for districts in a city. Each district is a node, and two districts share an edge when they share a border. You know the map and the building ages in every district. To test your model, you set aside the prices in a group of districts and predict them using the prices available in the training districts.
