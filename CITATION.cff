@@ -28,7 +28,6 @@ authors:
   - family-names: Wu
     given-names: Cai
     affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
-    email: caiwu@hkust-gz.edu.cn
 preferred-citation:
   type: conference-paper
   title: "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation"
@@ -60,4 +59,3 @@ preferred-citation:
     - family-names: Wu
       given-names: Cai
       affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
-      email: caiwu@hkust-gz.edu.cn
