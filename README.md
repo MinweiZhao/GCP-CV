@@ -1,5 +1,9 @@
 # GCP-CV
 
+> **[Extended version with supplementary material (arXiv:2612.12496)](https://arxiv.org/abs/2612.12496)**
+>
+> The [arXiv PDF](https://arxiv.org/pdf/2612.12496) includes the AAAI-27 paper and its technical appendix in a single document.
+
 **GCP-CV helps you check whether changing which areas you hold out for testing changes which model looks best.** It is a way to evaluate graph neural networks (GNNs) on a map. This repository gives you a Python tool for scoring a split you already use, plus a four-node example you can run without installing any packages.
 
 Companion to *Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation*, accepted to the **AAAI 2027 Main Technical Track**.
